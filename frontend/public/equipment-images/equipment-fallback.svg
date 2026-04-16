@@ -1,0 +1,9 @@
+<svg width="640" height="420" viewBox="0 0 640 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="420" rx="32" fill="#F7FAFC"/>
+  <rect x="40" y="40" width="560" height="340" rx="28" fill="#FFFFFF"/>
+  <rect x="204" y="112" width="232" height="140" rx="24" fill="#E7F0FB"/>
+  <rect x="280" y="88" width="80" height="48" rx="18" fill="#74B59F"/>
+  <rect x="226" y="286" width="188" height="20" rx="10" fill="#D4E0EF"/>
+  <text x="104" y="350" fill="#112031" font-family="Arial, sans-serif" font-size="34" font-weight="700">Equipment Preview</text>
+  <text x="144" y="382" fill="#62748A" font-family="Arial, sans-serif" font-size="18">Image unavailable</text>
+</svg>

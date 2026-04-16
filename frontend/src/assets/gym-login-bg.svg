@@ -1,0 +1,57 @@
+<svg width="1600" height="1100" viewBox="0 0 1600 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="130" y1="80" x2="1450" y2="980" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D1B2A"/>
+      <stop offset="0.52" stop-color="#14293D"/>
+      <stop offset="1" stop-color="#1D3557"/>
+    </linearGradient>
+    <radialGradient id="glowWarm" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(310 210) rotate(24) scale(460 340)">
+      <stop stop-color="#F59E0B" stop-opacity="0.68"/>
+      <stop offset="1" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCool" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1240 170) rotate(140) scale(420 300)">
+      <stop stop-color="#3B82F6" stop-opacity="0.48"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blurHeavy" x="-120" y="-120" width="1840" height="1340" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+    <filter id="blurMedium" x="-80" y="-80" width="1760" height="1260" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1100" fill="url(#bg)"/>
+  <ellipse cx="310" cy="210" rx="460" ry="340" fill="url(#glowWarm)"/>
+  <ellipse cx="1240" cy="170" rx="420" ry="300" fill="url(#glowCool)"/>
+
+  <g filter="url(#blurHeavy)" opacity="0.9">
+    <rect x="0" y="770" width="1600" height="380" fill="#0A1321"/>
+    <rect x="120" y="420" width="310" height="24" rx="12" fill="#D8E1EA" fill-opacity="0.30"/>
+    <rect x="1180" y="420" width="280" height="24" rx="12" fill="#D8E1EA" fill-opacity="0.26"/>
+    <rect x="430" y="360" width="28" height="380" rx="14" fill="#93A8BF" fill-opacity="0.20"/>
+    <rect x="1124" y="360" width="28" height="380" rx="14" fill="#93A8BF" fill-opacity="0.20"/>
+  </g>
+
+  <g filter="url(#blurMedium)" opacity="0.82">
+    <rect x="230" y="390" width="430" height="34" rx="17" fill="#E8F0F7" fill-opacity="0.28"/>
+    <rect x="940" y="390" width="390" height="34" rx="17" fill="#E8F0F7" fill-opacity="0.25"/>
+    <rect x="330" y="418" width="30" height="252" rx="15" fill="#C7D4E2" fill-opacity="0.22"/>
+    <rect x="532" y="418" width="30" height="252" rx="15" fill="#C7D4E2" fill-opacity="0.22"/>
+    <rect x="1040" y="418" width="30" height="252" rx="15" fill="#C7D4E2" fill-opacity="0.20"/>
+    <rect x="1230" y="418" width="30" height="252" rx="15" fill="#C7D4E2" fill-opacity="0.20"/>
+
+    <circle cx="447" cy="560" r="116" fill="#0F1724" fill-opacity="0.55"/>
+    <circle cx="1160" cy="560" r="124" fill="#0F1724" fill-opacity="0.52"/>
+
+    <rect x="672" y="504" width="256" height="46" rx="23" fill="#E8F0F7" fill-opacity="0.17"/>
+    <rect x="692" y="552" width="216" height="38" rx="19" fill="#E8F0F7" fill-opacity="0.13"/>
+    <rect x="760" y="378" width="20" height="250" rx="10" fill="#C9D7E5" fill-opacity="0.18"/>
+    <rect x="820" y="378" width="20" height="250" rx="10" fill="#C9D7E5" fill-opacity="0.18"/>
+  </g>
+
+  <g opacity="0.18">
+    <rect x="0" y="720" width="1600" height="2" fill="#FFFFFF"/>
+    <rect x="0" y="756" width="1600" height="2" fill="#FFFFFF"/>
+  </g>
+</svg>
